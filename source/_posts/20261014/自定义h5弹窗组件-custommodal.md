@@ -6,8 +6,8 @@ categories: [笔记]
 top_img: "https://img.8845.top/img2/%E7%9C%9F%E5%AF%BB%E9%85%B1.png"
 cover: "https://img.8845.top/img2/%E7%9C%9F%E5%AF%BB%E9%85%B1.png"
 ---
-
 我自己自定义了一套H5页面统一风格的弹窗组件，支持**提示弹窗**、**确认弹窗**、**自定义内容弹窗**，可插入表单、图片等任意元素，并支持自定义标题、图标和背景图。
+
 ![](https://raw.githubusercontent.com/drda-x/images/main/20261014150121391.png)
 
 ---
